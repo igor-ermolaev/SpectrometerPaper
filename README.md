@@ -1,10 +1,6 @@
 # SpectrometerPaper
 This project investigates the performance of a homemade spectrometer compared to professional spectral data. Includes raw data, calibration code, plotting scripts, and processed spectra.
 
-# QuantumSpectrometerPaper
-
-This project investigates whether a homemade spectrometer can detect light spectra and quantum effects in comparison with professional reference data (e.g., MIT, Duke).
-
 ## Structure
 - `data_raw/` – original, unmodified raw spectra.
 - `data_processed/` – calibrated/cleaned data (CSV/Excel).
