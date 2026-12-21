@@ -17,4 +17,4 @@ This project investigates the performance of a homemade spectrometer compared to
 4. Compare with data in `comparison_data/`.
 
 ## Author
-Igor Ermolaev – Apex Friendship High School
+Igor Ermolaev, Apex Friendship High School
